@@ -47,7 +47,7 @@ overflow: hidden;
   z-index: 2;
   clip-path: circle(0px at var(--x) var(--y));
   transition: clip-path 0.1s;
-  background: url(windSurfe.jpg);
+  background: url(pexels-wavyvisuals-377312923-17304846.jpg);
   background-size: cover;
   display: flex;
   justify-content: center;
